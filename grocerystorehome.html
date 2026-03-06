@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenBasket | Online Grocery</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+    body{background:#f6f7fb;color:#222}
+    a{text-decoration:none;color:inherit}
+
+    /* ===== Top Bar ===== */
+    .topbar{background:#0f766e;color:#eafff7;font-size:14px}
+    .topbar .wrap{max-width:1200px;margin:auto;padding:8px 20px;display:flex;justify-content:space-between}
+
+    /* ===== Header ===== */
+    header{background:#ffffff;box-shadow:0 6px 20px rgba(0,0,0,.06);position:sticky;top:0;z-index:9}
+    .nav{max-width:1200px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-size:28px;font-weight:700;color:#0f766e}
+    .menu a{margin-left:22px;font-weight:600}
+    .cta{background:#0f766e;color:#fff;padding:10px 18px;border-radius:999px}
+
+    /* ===== Hero ===== */
+    .hero{max-width:1200px;margin:30px auto;padding:30px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+    .hero-card{background:linear-gradient(135deg,#ecfeff,#f0fdf4);border-radius:22px;padding:40px}
+    .badge{display:inline-block;background:#dcfce7;color:#065f46;padding:6px 12px;border-radius:999px;font-weight:600;margin-bottom:14px}
+    .hero h1{font-size:48px;line-height:1.1;margin-bottom:14px}
+    .hero p{font-size:18px;color:#444;margin-bottom:22px}
+    .hero .btns a{display:inline-block;margin-right:12px}
+    .btn{padding:12px 22px;border-radius:12px;font-weight:700}
+    .btn.primary{background:#0f766e;color:#fff}
+    .btn.ghost{border:2px solid #0f766e;color:#0f766e}
+    .hero-img{border-radius:22px;overflow:hidden}
+    .hero-img img{width:100%;height:100%;object-fit:cover}
+
+    /* ===== Stats ===== */
+    .stats{max-width:1200px;margin:10px auto 30px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:0 20px}
+    .stat{background:#fff;border-radius:16px;padding:18px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+    .stat h3{font-size:28px;color:#0f766e}
+    .stat p{color:#555}
+
+    /* ===== Categories ===== */
+    .section{max-width:1200px;margin:60px auto;padding:0 20px}
+    .section h2{text-align:center;font-size:34px;margin-bottom:26px}
+    .cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+    .cat{background:#fff;border-radius:18px;padding:28px;text-align:center;box-shadow:0 10px 28px rgba(0,0,0,.07);transition:.25s}
+    .cat:hover{transform:translateY(-6px)}
+    .cat span{font-size:40px;display:block;margin-bottom:10px}
+
+    /* ===== Deals ===== */
+    .deal{background:linear-gradient(135deg,#ffedd5,#fff7ed);border-radius:22px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+    .deal h3{font-size:32px;margin-bottom:10px}
+
+    /* ===== Products ===== */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+    .card{background:#fff;border-radius:18px;box-shadow:0 10px 28px rgba(0,0,0,.07);padding:14px}
+    .card img{width:100%;height:170px;object-fit:cover;border-radius:14px}
+    .card h4{margin:10px 0}
+    .price{font-weight:800;color:#0f766e}
+    .card button{width:100%;margin-top:10px;padding:10px;border:none;border-radius:12px;background:#0f766e;color:#fff;font-weight:700}
+
+    /* ===== Footer ===== */
+    footer{background:#0b1220;color:#cbd5e1;margin-top:70px}
+    footer .wrap{max-width:1200px;margin:auto;padding:30px 20px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px}
+    footer h4{color:#fff;margin-bottom:10px}
+    .copy{text-align:center;padding:14px;border-top:1px solid rgba(255,255,255,.1)}
+
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .stats{grid-template-columns:repeat(2,1fr)}
+      .deal{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap"><span>🚚 Free delivery on orders above ₹499</span><span>📞 24x7 Support</span></div></div>
+
+<header>
+  <div class="nav">
+    <div class="brand">GreenBasket</div>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="GroceryStore.html">Products</a>
+      <a href="#">Offers</a>
+      <a href="#">Contact</a>
+      <a class="cta" href="GroceryStore.html">Cart</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-card">
+    <span class="badge">Fresh • Organic • Fast</span>
+    <h1>Daily Groceries,
+      <br/>Delivered Fresh</h1>
+    <p>Shop vegetables, fruits and essentials from trusted farmers and brands.</p>
+    <div class="btns">
+      <a class="btn primary" href="GroceryStore.html">Start Shopping</a>
+      <a class="btn ghost" href="">View Deals</a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e" />
+  </div>
+</section>
+
+<section class="stats">
+  <div class="stat"><h3>10k+</h3><p>Happy Customers</p></div>
+  <div class="stat"><h3>30 min</h3><p>Fast Delivery</p></div>
+  <div class="stat"><h3>100%</h3><p>Fresh Items</p></div>
+  <div class="stat"><h3>500+</h3><p>Products</p></div>
+</section>
+
+<section class="section">
+  <h2>Shop by Category</h2>
+  <div class="cats">
+    <div class="cat"><span>🥦</span>Vegetables</div>
+    <div class="cat"><span>🍎</span>Fruits</div>
+    <div class="cat"><span>🧂</span>Spices</div>
+    <div class="cat"><span>🛢️</span>Oil & Grocery</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="deal">
+    <div>
+      <h3>🔥 Weekend Mega Sale</h3>
+      <p>Flat 25% OFF on vegetables & fruits. Limited time only.</p>
+      <a class="btn primary" href="#">Grab Offer</a>
+    </div>
+    <img style="width:100%;border-radius:18px" src="https://images.unsplash.com/photo-1543168256-418811576931" />
+  </div>
+</section>
+
+<section class="section">
+  <h2>Popular Products</h2>
+  <div class="grid">
+    <div class="card"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20240308174500/f12.jpg"><h4>Apple</h4><div class="price">₹199/kg</div><button>Add to Cart</button></div>
+    <div class="card"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20240308174616/o12.jpg"><h4>Orange</h4><div class="price">₹149/kg</div><button>Add to Cart</button></div>
+    <div class="card"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20240308174326/d12.jpg"><h4>Salt</h4><div class="price">₹20</div><button>Add to Cart</button></div>
+    <div class="card"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20240308181947/o123.jpg"><h4>Cooking Oil</h4><div class="price">₹499</div><button>Add to Cart</button></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><h4>GreenBasket</h4><p>Fresh groceries delivered to your doorstep.</p></div>
+    <div><h4>Quick Links</h4><p>Home<br/>Products<br/>Offers</p></div>
+    <div><h4>Contact</h4><p>Email: support@greenbasket.com<br/>Phone: +91 9XXXXXXX</p></div>
+  </div>
+  <div class="copy">© 2025 GreenBasket. All rights reserved.</div>
+</footer>
+<script>
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+link.addEventListener('click', e => {
+e.preventDefault();
+const target = document.querySelector(link.getAttribute('href'));
+if(target){ target.scrollIntoView({behavior:'smooth'}); }
+});
+});
+
+
+let cartCount = 0;
+const cartBadge = document.createElement('span');
+cartBadge.style.background = '#ff4d4f';
+cartBadge.style.color = '#fff';
+cartBadge.style.padding = '2px 6px';
+cartBadge.style.borderRadius = '50%';
+cartBadge.style.fontSize = '12px';
+cartBadge.style.marginLeft = '6px';
+cartBadge.innerText = cartCount;
+
+
+document.querySelectorAll('a').forEach(a=>{
+if(a.innerText.toLowerCase().includes('cart')){
+a.appendChild(cartBadge);
+}
+});
+
+
+
+document.querySelectorAll('.product button').forEach(btn => {
+btn.addEventListener('click', () => {
+cartCount++;
+cartBadge.innerText = cartCount;
+btn.innerText = 'Added ✓';
+btn.style.background = '#38ef7d';
+setTimeout(()=>{
+btn.innerText = 'Add to Cart';
+btn.style.background = '#11998e';
+},1200);
+});
+});
+
+
+window.addEventListener('scroll', () => {
+const header = document.querySelector('header');
+if(window.scrollY > 50){
+header.style.boxShadow = '0 4px 12px rgba(0,0,0,0.2)';
+} else {
+header.style.boxShadow = 'none';
+}
+});
+</script>
+</body>
+</html>
